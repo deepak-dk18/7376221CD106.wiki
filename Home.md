@@ -28,6 +28,13 @@ Welcome to the 7376221CD106 wiki!
 ![image](https://github.com/deepak-dk18/7376221CD106/assets/123286596/7d807fdb-23fa-4532-a438-ce8a49ae5386)
 
 
+MEAN_STACK_APP
+
+
+![image](https://github.com/deepak-dk18/7376221CD106/assets/123286596/557d29ef-befa-4bd4-b0bd-ce49b5acc4e9)
+
+
+
 
 
 
