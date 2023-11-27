@@ -7,26 +7,27 @@ Welcome to the 7376221CD106 wiki!
 
 
 
-ANGULAR:
+
 
 
 ![image](https://github.com/deepak-dk18/7376221CD106/assets/123286596/a31bac47-ac19-42fe-9efa-f3be8aa25e8e)
 
 
 
-EXPRESS.JS:
+
 
 
 ![image](https://github.com/deepak-dk18/7376221CD106/assets/123286596/eac4afe4-5579-4837-92b0-eaa3f6831ecc)
 
 
 
-
-MONGO DB:
-
+ANGULAR:
 
 
 ![image](https://github.com/deepak-dk18/7376221CD106/assets/123286596/ce29d8eb-11cf-47f1-9b7c-a6e6d25b9817)
+
+
+EXPRESS.JS:
 
 
 ![image](https://github.com/deepak-dk18/7376221CD106/assets/123286596/3bac01cc-ca18-4967-856b-fac889f88f34)
@@ -35,6 +36,8 @@ MONGO DB:
 
 
 
+
+MONGO DB:
 
 
 
