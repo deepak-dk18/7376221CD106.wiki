@@ -52,6 +52,24 @@ MEAN_STACK_APP
 
 
 
+database
+
+![image](https://github.com/deepak-dk18/7376221CD106/assets/123286596/2683d98f-b32d-4346-81ee-0dc1ccc6842b)
+
+
+
+
+
+
+postman
+
+
+
+![image](https://github.com/deepak-dk18/7376221CD106/assets/123286596/7e5f3531-6f9e-4c84-b7d6-67a4b8afb851)
+
+
+
+
 
 
 
